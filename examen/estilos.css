@@ -1,0 +1,97 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #ffffff;
+    color: #333;
+}
+header {
+    background-color: #8b1616;
+    color: ffaeae;
+    text-align: center;
+    padding: 5%;
+}
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 10px;
+    border-radius: 2px;
+}
+h2 {color: #8b1616;}
+.catalogo {display: flex; text-align: justify; gap: 15px;}
+
+.producto{
+    background-color: #f7eeee;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px;
+    width: 220px;
+}
+button {
+    background-color: #ffe4e4;
+    color: #8b1616;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
+.carrito{
+    display: flex;
+    text-align: end;
+
+}
+button:hover {
+    background-color: #620d0d;
+}
+
+.filtros {
+    margin-bottom: 20px;
+}
+
+input:not([type="radio"]):not([type="checkbox"]),
+select {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+}
+
+small {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.error {
+    color: red;
+    border-color: red;
+}
+
+.exito {
+    color: rgb(128, 0, 0);
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.receta {
+    color: #b05b00;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #8b1616;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

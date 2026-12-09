@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmacia Del Sol</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Farmacia Del Sol</h1>
+        <p>Tu paz todas las mañanas </p>
+    </header>
+    <main>
+        <section id="catalogo" class="catalogo">
+            <h2>Catálogo</h2>
+            <div class="filtros">
+                <button class="filtrarProductos('Todos')">Todos</button>
+                <button class="filtrarProductos('Medicamentos')">Medicamentos</button>
+                <button class="filtrarProductos('CuidadoPersonal')">Cuidado personal</button>
+                <button class="filtrarProductos('Bebés')">Bebés</button>
+            </div>
+            <div class="carrito">
+            <h2>Carrito</h2>
+            <ul id="Carrito"></ul>
+            <p>Cantidad de productos: <span id="cantidad">0</span></p>
+            <p>Total: $<span id="total">0</span></p>
+            <button id="vaciarCarrito">Vaciar carrito</button>
+            </div>
+        </section>
+        <section>
+            <h2>Datos para el envío</h2>
+            <form id="formulario">
+                <label for="nombre">Nombre y apellido:</label>
+                <input type="text" id="nombre"><small id="errorNombre"></small>
+                <label for="dni">DNI:</label>
+                <input type="text" id="dni"><small id="errorDni"></small>
+                <label for="email">Email:</label>
+                <input type="text" id="email"> <small id="errorEmail"></small>
+                <label for="telefono">Teléfono:</label>
+                <input type="text" id="telefono"><small id="errorTelefono"></small>
+                <label for="localidad">Localidad:</label>
+                <select id="localidad">
+                    <option value="">Elegí tu localidad</option>
+                    <option value="Córdoba">Córdoba</option>
+                    <option value="Villa Carlos Paz">Villa Carlos Paz</option>
+                    <option value="Alta Gracia">Alta Gracia</option>
+                    <option value="La Calera">La Calera</option>
+                    <option value="Jesús María">Jesús María</option>
+                </select>
+                <small id="errorLocalidad"></small>
+                <p>Forma de pago:</p>
+                <label><input type="radio" name="pago" value="Efectivo"> Efectivo</label>
+                <label><input type="radio" name="pago" value="Transferencia">Transferencua</label>
+                <label><input type="radio" name="pago" value="Tarjeta">Tarjeta</label><small id="errorPago"></small>
+                <p><input type="checkbox" id="receta">Tengo la receta médica</p><small id="errorReceta"></small>
+                <button type="submit"> Comprar</button>
+            </form>
+            <p id="mensajeExito"></p>
+        </section>
+    <footer>
+        <p>Farmacia del sol</p>
+        <p>farmaciasdelsol24@gmail.com</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

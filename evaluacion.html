@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Torneo Gemer PRoA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h2>Torneo Gemer PRoA</h2>
+
+    </header>
+    <h1>Gamer PRoA</h1>
+    <form >
+        <h3>¿Todavia no te registraste?</h3>
+        <h2>REGISTRATE AHORA</h2>
+        <label for="nombre">Nombre y apellido </label>
+        <input type="text" id="nombre" name="nombre" >
+        <label for="edad">edad </label>
+        <input type="number" id="edad" name="edad">
+        <div>
+            <label for="Modalidad">Modalidad</label>
+            <select id="Modalidad" name="Modalidad" required>
+            <option value="Solo" selected>Solo</option>
+            <option value="Duo">Duo</option>
+            <option value="De a 4">De a 4</option>
+            </select>
+        </div>
+        <div>
+            <label for="juego">Juego</label>
+            <select id="juego" name="juego" required>
+            <option value="cs" selected>Counter Strike</option>
+            <option value="sf">Street Fighter</option>
+            <option value="t">Tekken </option>            
+            <option value="mk">Mortal Kombat </option>
+            <option value="tkof">The King of Fighters </option>
+            </select>
+        </div>
+        <div class="Remeras">
+            <label><input type="radio" name="remeras" value="solo-ida">Tenemos remeras que nos representan como grupo</label>
+            <label><input type="radio" name="remeras" value="ida-vuelta" checked> No poseemos remeras</label>
+        </div>
+        <div class="botones">
+            <button class="boton2" type="reset">Vaciar</button>
+            <button class="boton3" type="submit">¡Inscribirme!</button>
+        </div>
+    </form>
+    <article class="menu">
+        <h3>Bienvenido al menu</h3>
+        <p>Puedes encargar ahora o comprar wen el momento contamos con gran variedad de comidas.</p>
+        <div>
+            <label for="comida">¿Que quieres comer?</label>
+            <select id="comida" name="comida" required>
+            <option value="Mmmmm"selected>Mmmmm... </option>
+            <option value="Hamburgesa" >Hamburgesa - $6500</option>
+            <option value="miga">Sandwich de miga - 1300</option>
+            <option value="milanesa">Sandwich De milanesa - 7400</option>            
+            <option value="vegetariano">Sandwich vegetariano - 9500</option>
+            <option value="Pebete">Pebete - 2000 </option>
+            <option value="Pizza">Pizza - 13500 </option>
+            <option value="Araves">Empanadas Araves- 15000 </option>
+            <option value="Dulces">Empanadas Dulces- 12500 </option>
+            <option value="Saladas">Empanadas Saladas- 12500 </option>
+            <option value="Picantes">Empanadas Picantes- 15000 </option>
+            </select>
+        </div>
+    </article>
+    <script scr="evaluacion.js"></script>
+
+</body>
+</html>

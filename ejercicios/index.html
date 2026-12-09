@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Torneo Gamer ProA</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>Torneo Gamer ProA</h1>
+    <form id="formulario">
+        <label for="usuario">Nombre de usuario:</label>
+        <input type="text" id="usuario">
+        <p id="contador">0/15 caracteres</p>
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad">
+        <p id="errorEdad"></p>
+        <label>Modalidad:</label>
+        <input type="radio" name="modalidad" value="individual" checked>
+        Individual ($2000)
+        <input type="radio" name="modalidad" value="duo">
+        Dúo ($3500)
+        <input type="radio" name="modalidad" value="equipo">
+        Equipo de 4 ($6000)
+        <p id="costoModalidad">Costo: $2000</p>
+        <label for="juego">Elegí un juego:</label>
+        <select id="juego">
+            <option value="Rocket League">Rocket League</option>
+            <option value="Minecraft">Minecraft</option>
+            <option value="Fortnite">Fortnite</option>
+            <option value="Valorant">Valorant</option>
+        </select>
+        <label>Extras:</label>
+        <input type="checkbox" name="extra" value="remera">
+        Remera del torneo ($800)
+        <input type="checkbox" name="extra" value="auriculares">
+        Alquiler de auriculares ($800)
+        <input type="checkbox" name="extra" value="vianda">
+        Vianda ($800)
+        <button type="submit">Cokmprar</button>
+    </form>
+    <h2>Jugadores inscriptos</h2>
+    <ul id="listaJugadores"></ul>
+    <p id="cantidadJugadores">Jugadores inscriptos: 0</p>
+    <p id="bienvenida"></p>
+    <script src="script.js"></script>
+</body>
+</html>
